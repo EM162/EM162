@@ -36,11 +36,6 @@
 
 ---
 
-## 📈 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
-
----
-
 ## 📫 Contact Me
 - Email: emansamehmohamed12@gmail.com
 - LinkedIn: https://www.linkedin.com/in/eman-sameh2/
